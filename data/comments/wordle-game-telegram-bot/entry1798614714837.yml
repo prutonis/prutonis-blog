@@ -1,0 +1,17 @@
+_id: 4af213b0-0420-11f2-8f0a-e744807eb58b
+name: Junwei
+email: 673af97080564e436d8ae4abca923bf9
+message: >-
+  Clean Go project structure for learning `telebot` / Botfather
+  workflows—building a stateful game loop like Wordle is a great way to get
+  comfortable with Go structs and per-chat session state without framework
+  bloat. One practical quirk we ran into when extending Telegram bots beyond
+  text/emoji grids into `sendVideo` or `sendAnimation` shareable recap clips:
+  the standard Bot API enforces a 50 MB upload cap, and iOS/Android Telegram
+  clients stall first-frame inline playback unless the MP4 is encoded with
+  `yuv420p` and `-movflags +faststart` (moving the `moov` atom to byte zero)
+  around `H.264 CRF 23`. (Disclosure: I work on VideoEnhancer — our
+  browser-based [two-pass H.264 video
+  compressor](https://videoenhancer.app/video-compress) uses that exact `CRF 23
+  +faststart` pipeline for chat and bot video payloads).
+date: 1798614714
